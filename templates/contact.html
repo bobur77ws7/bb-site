@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt — B&B</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="logo">B&amp;B</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/">Bosh sahifa</a></li>
+        <li><a href="/haqimizda">Biz haqimizda</a></li>
+        <li><a href="/kontakt" class="active">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a href="/kontakt" class="btn btn-primary">Bogʻlanish</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:80px 0 60px;">
+  <div class="wrap">
+    <span class="eyebrow reveal">Bogʻlanish</span>
+    <h1 class="reveal reveal-delay-1" style="max-width:16ch;">Bepul oʻlchov buyurtma qiling</h1>
+    <p class="lead reveal reveal-delay-2">Formani toʻldiring — tez orada siz bilan bogʻlanamiz.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="info-item">
+          <span class="tag">MANZIL</span>
+          <p>Toshkent shahar, Tafakkur koʻchasi</p>
+        </div>
+        <div class="info-item">
+          <span class="tag">TELEFON</span>
+          <p>+998 93 541 99 96</p>
+        </div>
+        <div class="info-item">
+          <span class="tag">EMAIL</span>
+          <p>kamolitdin99@gmail.com</p>
+        </div>
+        <div class="info-item">
+          <span class="tag">ISH VAQTI</span>
+          <p>Har kuni: 10:00 – 22:00</p>
+        </div>
+        <div class="info-item" style="border-bottom:none;">
+          <span class="tag">IJTIMOIY TARMOQ</span>
+          <p>
+            <a class="ig-link" href="https://instagram.com/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+              Instagram
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <form class="contact-form reveal reveal-delay-1" autocomplete="off">
+        <div class="form-row">
+          <label for="name">Ism-familiya</label>
+          <input type="text" id="name" name="name" placeholder="Ismingiz" required>
+        </div>
+        <div class="form-row">
+          <label for="phone">Telefon raqam</label>
+          <input type="tel" id="phone" name="phone" placeholder="+998 90 000 00 00" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email (ixtiyoriy)</label>
+          <input type="email" id="email" name="email" placeholder="email@example.com">
+        </div>
+        <div class="form-row">
+          <label for="message">Xabar</label>
+          <textarea id="message" name="message" placeholder="Deraza yoki eshik haqida qisqacha maʼlumot..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Soʻrov yuborish</button>
+        <p class="form-status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">B&amp;B — derazalar va eshiklar ishlab chiqarish, sotish va oʻrnatish.</div>
+    <div class="f-cols">
+      <div class="f-col">
+        <h4>Sahifalar</h4>
+        <a href="/">Bosh sahifa</a>
+        <a href="/haqimizda">Biz haqimizda</a>
+        <a href="/kontakt">Kontakt</a>
+      </div>
+      <div class="f-col">
+        <h4>Aloqa</h4>
+        <p>+998 93 541 99 96</p>
+        <p>kamolitdin99@gmail.com</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 B&amp;B. Barcha huquqlar himoyalangan.</div>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
